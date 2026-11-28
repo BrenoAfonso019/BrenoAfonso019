@@ -3,7 +3,6 @@
 # Olá, eu sou o Breno Afonso 👋
 
 **Estudante de Desenvolvimento de Sistemas na ETEC Hortolândia**
-Desenvolvimento Web · Back-End · Desenvolvimento de Jogos
 
 📍 Hortolândia, SP — Brasil
 
