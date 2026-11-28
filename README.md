@@ -15,12 +15,10 @@
 
 ## 💼 Sobre mim
 
-Sou estudante do 2º ano do curso técnico em Desenvolvimento de Sistemas na ETEC Hortolândia. Estudo desenvolvimento web, back-end e banco de dados, e tenho interesse em Inteligência Artificial, Cibersegurança e desenvolvimento de jogos.
-
-Estou reconstruindo meu perfil no GitHub para reunir os projetos que desenvolvo ao longo do curso.
+Sou estudante do 2º ano do curso técnico em Desenvolvimento de Sistemas na ETEC Hortolândia. Estudo desenvolvimento web, back-end e banco de dados, e tenho interesse em Inteligência Artificial, Cibersegurança e projetos práticos.
 
 - 🎯 **Objetivo atual:** concluir o curso técnico e publicar meus primeiros projetos completos
-- 📚 **Estudando agora:** C#, Python, JavaScript e React
+- 📚 **Estudando agora:** Python, C#, JavaScript, React e MySQL
 - 🏀 **Fora do código:** basquete, que também inspira alguns dos meus projetos
 
 ---
@@ -40,32 +38,8 @@ Estou reconstruindo meu perfil no GitHub para reunir os projetos que desenvolvo 
 
 ---
 
-## 🚀 Projetos em desenvolvimento
+## 🚀 Projeto em desenvolvimento
 
 ### 🏀 HoopGrade
 **App de personal trainer de basquete**
 Gera treinos personalizados de acordo com a posição, o nível e os objetivos do jogador, com ajustes conforme a evolução. Planejado com integração à API do Claude (IA).
-
-### 📊 Scoreboard Manager
-**Sistema de gestão esportiva · MySQL**
-Cadastro de times e jogadores, registro de resultados e geração automática da tabela de classificação.
-
-### 🎲 Gacha System
-**Desenvolvimento de jogos · Roblox Studio (Luau)**
-Sistema de sorteio com raridades, elementos e inventário. Próximas etapas: sistema de sorte, sorteio automático, novos mundos, fusão de itens e trocas entre jogadores.
-
----
-
-## 📈 Estatísticas
-
-<div align="center">
-
-![Repositórios](https://img.shields.io/github/repos/BrenoAfonso019?style=for-the-badge&logo=github&label=Reposit%C3%B3rios&color=0A66C2)
-![Seguidores](https://img.shields.io/github/followers/BrenoAfonso019?style=for-the-badge&logo=github&label=Seguidores&color=0A66C2)
-![Último commit](https://img.shields.io/github/last-commit/BrenoAfonso019/BrenoAfonso019?style=for-the-badge&logo=github&label=%C3%9Altimo%20commit&color=0A66C2)
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/BrenoAfonso019/BrenoAfonso019/output/github-contribution-grid-snake-dark.svg" alt="Gráfico de contribuições"/>
-
-</div>
